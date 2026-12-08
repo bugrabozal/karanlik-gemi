@@ -1,0 +1,20 @@
+# Toplanan veri dosyaları (büyük ve tekrar üretilebilir)
+*.jsonl
+*.csv
+*.parquet
+data/
+
+# Gizli bilgiler
+.env
+*.secret
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Editör / sistem
+.vscode/
+.DS_Store
+Thumbs.db
